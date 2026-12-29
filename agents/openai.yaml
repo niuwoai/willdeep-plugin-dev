@@ -1,0 +1,4 @@
+interface:
+  display_name: "WillDeep 插件开发"
+  short_description: "创建、调试与交付可在 WillDeep 插件中心安装的插件"
+  default_prompt: "使用 $willdeep-plugin-dev 开发一个本地 WillDeep 插件，验证打包、权限与安装。"
